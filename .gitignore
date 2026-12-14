@@ -1,0 +1,20 @@
+# Environment files and secrets
+**/.env
+**/.env.*
+!**/.env.example
+*.pem
+
+# Foundry build output
+**/cache/
+**/out/
+**/broadcast/
+**/zkout/
+**/graphify-out/
+**/coverage/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp

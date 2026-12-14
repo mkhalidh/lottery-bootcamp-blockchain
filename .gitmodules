@@ -1,0 +1,30 @@
+[submodule "eth-foundry-devops"]
+	path = foundry-smart-contract-lottery-cu/lib/foundry-devops
+	url = https://github.com/cyfrin/foundry-devops
+[submodule "eth-chainlink"]
+	path = foundry-smart-contract-lottery-cu/lib/chainlink-brownie-contracts
+	url = https://github.com/smartcontractkit/chainlink-brownie-contracts
+[submodule "eth-forge-std"]
+	path = foundry-smart-contract-lottery-cu/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "eth-solmate"]
+	path = foundry-smart-contract-lottery-cu/lib/solmate
+	url = https://github.com/transmissions11/solmate
+[submodule "draft-chainlink"]
+	path = lottery-foundry/lib/chainlink-brownie-contracts
+	url = https://github.com/smartcontractkit/chainlink-brownie-contracts
+[submodule "draft-forge-std"]
+	path = lottery-foundry/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "usdc-foundry-devops"]
+	path = usdc/foundry-smart-contract-lottery-cu/lib/foundry-devops
+	url = https://github.com/cyfrin/foundry-devops
+[submodule "usdc-chainlink"]
+	path = usdc/foundry-smart-contract-lottery-cu/lib/chainlink-brownie-contracts
+	url = https://github.com/smartcontractkit/chainlink-brownie-contracts
+[submodule "usdc-forge-std"]
+	path = usdc/foundry-smart-contract-lottery-cu/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "usdc-solmate"]
+	path = usdc/foundry-smart-contract-lottery-cu/lib/solmate
+	url = https://github.com/transmissions11/solmate
